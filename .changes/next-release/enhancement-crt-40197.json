@@ -1,0 +1,5 @@
+{
+  "type": "enhancement",
+  "category": "``crt``",
+  "description": "When credentials can't be obtained during a CRT upload or download, it now raises the botocore error, with the ``AwsCrtError`` as its cause. With botocore 1.45.0 or later, credentials that S3 rejects as expired are now marked for refresh instead of being reused until their normal refresh time. CRT transfers now handle both failures the same way as the classic transfer manager."
+}
